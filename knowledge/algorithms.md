@@ -4,6 +4,7 @@ The 100 most-liked LeetCode problems (热题 100), each with an original problem
 
 ---
 
+<!-- #region 1. Hashing (1–3) -->
 ### 1. Two Sum  ·  LC 1  ·  Easy  ·  Hashing
 
 **Problem:** Given an integer array `nums` and an integer `target`, return the indices of the two numbers that add up to `target`. Each input has exactly one solution, and you may not use the same element twice. You may return the answer in any order.
@@ -211,6 +212,9 @@ class Solution {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 2. Two Pointers (4–7) -->
 ### 4. Move Zeroes  ·  LC 283  ·  Easy  ·  Two Pointers
 
 **Problem:** Given an integer array `nums`, move all `0`s to the end of the array while maintaining the relative order of the non-zero elements. You must do this in place without making a copy of the array.
@@ -518,6 +522,9 @@ int trap(int[] height) {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 3. Sliding Window (8–9) -->
 ### 8. Longest Substring Without Repeating Characters  ·  LC 3  ·  Medium  ·  Sliding Window
 
 **Problem:** Given a string `s`, find the length of the longest substring that contains no repeating characters. A substring is a contiguous sequence of characters within the string.
@@ -676,6 +683,9 @@ class Solution {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 4. Substring (10–12) -->
 ### 10. Subarray Sum Equals K  ·  LC 560  ·  Medium  ·  Substring
 
 **Problem:** Given an integer array `nums` and an integer `k`, return the total number of contiguous subarrays whose elements sum to exactly `k`. A subarray is a contiguous, non-empty sequence of elements. Values may be negative, so the running sum is not monotonic.
@@ -937,6 +947,9 @@ String minWindow(String s, String t) {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 5. Array (13–17) -->
 ### 13. Maximum Subarray  ·  LC 53  ·  Medium  ·  Array
 
 **Problem:** Given an integer array `nums`, find the contiguous subarray (containing at least one number) that has the largest sum, and return that sum. A subarray is a contiguous, non-empty sequence of elements.
@@ -1305,6 +1318,9 @@ int firstMissingPositive(int[] nums) {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 6. Matrix (18–21) -->
 ### 18. Set Matrix Zeroes  ·  LC 73  ·  Medium  ·  Matrix
 
 **Problem:** Given an `m x n` integer matrix, if any element is 0, set its entire row and its entire column to 0. You must do this in place, modifying the matrix directly.
@@ -1633,6 +1649,9 @@ boolean searchMatrix(int[][] matrix, int target) {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 7. Linked List (22–35) -->
 ### 22. Intersection of Two Linked Lists  ·  LC 160  ·  Easy  ·  Linked List
 
 **Problem:** Given the heads of two singly linked lists `headA` and `headB`, return the node at which the two lists intersect. If the two linked lists have no intersection, return `null`. The intersection is defined by reference (identity), not by value: the two lists share the same physical tail nodes starting from the intersection point. The lists must retain their original structure after your function returns. Aim for O(m + n) time and O(1) extra space.
@@ -2831,6 +2850,9 @@ class LRUCache {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 8. Binary Tree (36–50) -->
 ### 36. Binary Tree Inorder Traversal  ·  LC 94  ·  Easy  ·  Binary Tree
 
 **Problem:** Given the root of a binary tree, return the inorder traversal of its nodes' values. Inorder traversal visits the left subtree, then the current node, then the right subtree.
@@ -4118,6 +4140,9 @@ int gain(TreeNode n) {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 9. Graph (51–54) -->
 ### 51. Number of Islands  ·  LC 200  ·  Medium  ·  Graph
 
 **Problem:** Given an `m x n` 2D grid `grid` of characters where `'1'` represents land and `'0'` represents water, return the number of islands. An island is a group of `'1'`s connected 4-directionally (horizontally or vertically). You may assume all four edges of the grid are surrounded by water.
@@ -4563,6 +4588,9 @@ class Trie {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 10. Backtracking (55–62) -->
 ### 55. Permutations  ·  LC 46  ·  Medium  ·  Backtracking
 
 **Problem:** Given an array `nums` of distinct integers, return all the possible permutations. You may return the answer in any order.
@@ -5303,6 +5331,9 @@ void go(int r, int n, Set<Integer> cols, Set<Integer> d1, Set<Integer> d2, int[]
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 11. Binary Search (63–68) -->
 ### 63. Search Insert Position  ·  LC 35  ·  Easy  ·  Binary Search
 
 **Problem:** Given a sorted array of distinct integers `nums` and a `target` value, return the index of `target` if it is found in the array. If not, return the index where it would be inserted to keep the array sorted. You must write an algorithm that runs in `O(log n)` time.
@@ -5840,6 +5871,9 @@ double findMedianSortedArrays(int[] a, int[] b) {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 12. Stack (69–73) -->
 ### 69. Valid Parentheses  ·  LC 20  ·  Easy  ·  Stack
 
 **Problem:** Given a string `s` containing only the characters `'('`, `')'`, `'{'`, `'}'`, `'['`, and `']'`, determine whether the string is valid. A string is valid when every opening bracket is closed by a matching closing bracket of the same type, brackets are closed in the correct order, and every closing bracket has a corresponding opening bracket.
@@ -6280,6 +6314,9 @@ int largestRectangleArea(int[] heights) {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 13. Heap (74–76) -->
 ### 74. Kth Largest Element in an Array  ·  LC 215  ·  Medium  ·  Heap
 
 **Problem:** Given an integer array `nums` and an integer `k`, return the `k`th largest element in the array. Note that it is the `k`th largest element in sorted order, not the `k`th distinct element. Can you solve it without fully sorting the array?
@@ -6558,6 +6595,9 @@ class MedianFinder {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 14. Greedy (77–80) -->
 ### 77. Best Time to Buy and Sell Stock  ·  LC 121  ·  Easy  ·  Greedy
 
 **Problem:** You are given an array `prices` where `prices[i]` is the price of a given stock on day `i`. Choose a single day to buy one unit of the stock and a different, later day to sell it, so as to maximize your profit. Return the maximum profit you can achieve from this transaction. If no profit is possible, return `0`.
@@ -6848,6 +6888,9 @@ class Solution {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 15. Dynamic Programming (81–90) -->
 ### 81. Climbing Stairs  ·  LC 70  ·  Easy  ·  Dynamic Programming
 
 **Problem:** You are climbing a staircase that takes `n` steps to reach the top. Each time you may climb either `1` or `2` steps. Return the number of distinct ways you can climb to the top.
@@ -7613,6 +7656,9 @@ class Solution {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 16. Multi-dim DP (91–95) -->
 ### 91. Unique Paths  ·  LC 62  ·  Medium  ·  Multi-dim DP
 
 **Problem:** A robot starts at the top-left corner of an `m x n` grid and wants to reach the bottom-right corner. At each step it can move only one cell to the right or one cell down. Return the total number of distinct paths the robot can take.
@@ -7990,6 +8036,9 @@ int minDistance(String word1, String word2) {
 
 ---
 
+<!-- #endregion -->
+
+<!-- #region 17. Techniques (96–100) -->
 ### 96. Single Number  ·  LC 136  ·  Easy  ·  Techniques
 
 **Problem:** Given a non-empty integer array `nums` in which every element appears exactly twice except for one element that appears only once, find and return that single element. You must implement a solution with linear runtime complexity and use only constant extra space.
@@ -8372,3 +8421,5 @@ class Solution {
 - Binary search on value range is an alternative O(n log n) approach
 
 ---
+
+<!-- #endregion -->
