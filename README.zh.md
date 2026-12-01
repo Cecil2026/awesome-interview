@@ -25,7 +25,7 @@
 
 | 板块 | 内容 | 数量 |
 |---|---|---|
-| [knowledge/](knowledge/) | 按主题组织的问答库（算法 Py+TS+Java、AI/ML、前端、后端、架构、DevOps） | 600 |
+| [knowledge/](knowledge/) | 按主题组织的问答库（算法 Py+TS+Java、AI/ML、前端、后端、架构、DevOps、Java/Python/Angular 语言题） | 600 |
 | [interviews/](interviews/) | 公开来源的真实公司面试题（Google、Meta、亚马逊、微软、苹果、字节跳动、阿里、腾讯、华为、小米）——每家约 50 算法 + 12 非算法 | 623 |
 | [mock-interviews/](mock-interviews/) | 完整对话脚本的模拟面试——系统设计和行为面试 | 5 |
 | [roadmap/](roadmap/) | 前端、后端、全栈 8-10 周学习计划 + 一份通用面试周清单 | 4 |

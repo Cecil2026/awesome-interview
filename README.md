@@ -25,7 +25,7 @@ New here? Open [docs/](docs/) (or run `python tools/run_service.py --open`) and 
 
 | Section | What it is | Count |
 |---|---|---|
-| [knowledge/](knowledge/) | Topic-organized Q&A banks (algorithms in Py+TS+Java, AI/ML, frontend, backend, architecture, devops) | 600 |
+| [knowledge/](knowledge/) | Topic-organized Q&A banks (algorithms in Py+TS+Java, AI/ML, frontend, backend, architecture, devops, Java/Python/Angular language Q&A) | 600 |
 | [interviews/](interviews/) | Real, publicly known interview questions by company (Google, Meta, Amazon, Microsoft, Apple, ByteDance, Alibaba, Tencent, Huawei, Xiaomi) — ~50 algorithm + ~12 non-algorithm per company | 623 |
 | [mock-interviews/](mock-interviews/) | Full transcript-style mock interviews — system design and behavioral | 6 |
 | [roadmap/](roadmap/) | 8-10 week study plans for frontend, backend, fullstack + a universal week-of checklist | 4 |

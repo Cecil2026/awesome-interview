@@ -34,3 +34,4 @@ Strong answers also include a brief *Reflection* — one sentence on what you wo
 
 - [STAR questions bank (50 questions across 8 themes)](./star-questions.md)
 - [Amazon Leadership Principles (16 principles with sample questions)](./amazon-leadership-principles.md)
+- [Project story: DevOps AI agent platform (STAR, zh)](./project-story-devops-agent.zh.md)

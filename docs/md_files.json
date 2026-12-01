@@ -1,6 +1,6 @@
 {
   "generated_by": "tools/run_service.py",
-  "total": 37,
+  "total": 38,
   "categories": [
     "behavioral",
     "interviews",
@@ -162,6 +162,13 @@
       "file": "knowledge/frontend.md",
       "translations": {
         "zh": "knowledge/frontend.zh.md"
+      }
+    },
+    {
+      "category": "knowledge",
+      "file": "knowledge/languages.md",
+      "translations": {
+        "zh": "knowledge/languages.zh.md"
       }
     },
     {
